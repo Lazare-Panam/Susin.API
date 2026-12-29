@@ -18,4 +18,8 @@
     <ProjectReference Include="..\Susin.Core\Susin.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+  </ItemGroup>
+
 </Project>
